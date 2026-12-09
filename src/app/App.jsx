@@ -858,7 +858,7 @@ const STUDIO_AVAILABILITY = 'Booking Projects for Winter';
 const PARTNERSHIP_STATUS = 'open';
 const PARTNERSHIP_STATUS_LABELS = { open: 'Open', filled: 'Places filled', soon: 'Opening soon' };
 // Current round's closing date (shown on /portfolio-partnership; nothing expires automatically)
-const PARTNERSHIP_DEADLINE = { iso: '2026-11-30', label: '30 November 2026' };
+const PARTNERSHIP_DEADLINE = { iso: '2027-01-31', label: 'January 31, 2027' };
 // ?package= value that ticks Websites, notes "Portfolio Partnership" and pre-fills the message on the homepage enquiry form
 const PARTNERSHIP_PACKAGE_PARAM = 'portfolio-partnership';
 // "Start a similar project" (project popup): starting text for an empty message box, or the line added to a draft
@@ -3097,7 +3097,7 @@ export default function App({ page = 'home' }) {
           {/* Brand */}
           <div className="space-y-3">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="font-bold text-xs uppercase tracking-wider">{studioName}</span>
+              <a href="/" className="font-bold text-xs uppercase tracking-wider">{studioName}</a>
               <span className={`inline-flex items-center gap-1.5 text-[10px] font-mono uppercase px-2 py-0.5 rounded border ${activeTheme.badge}`}>
                 <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 {STUDIO_AVAILABILITY}
